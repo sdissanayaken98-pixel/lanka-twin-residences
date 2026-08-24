@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lanka Twin Residences — Luxury 3BR Apartment, Wattala Sri Lanka</title>
+<meta name="description" content="Luxury private 3-bedroom apartment in Wattala. Airport 30min, Colombo 20min. King beds, hot water, free parking. Book via WhatsApp or Airbnb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ocean:#0369A1;--ocean-l:#0EA5E9;--ocean-ll:#BAE6FD;--coral:#F97316;--coral-l:#FB923C;--emerald:#10B981;--emerald-l:#34D399;--gold:#FBBF24;--purple:#8B5CF6;--rose:#F43F5E;--dark:#0F172A;--d2:#1E293B;--d3:#334155;--d4:#64748B;--light:#F8FAFC;--light2:#E2E8F0;--white:#FFF;--ease:cubic-bezier(.4,0,.2,1);--grad1:linear-gradient(135deg,#0EA5E9,#8B5CF6,#F43F5E);--grad2:linear-gradient(135deg,#10B981,#0EA5E9);--grad3:linear-gradient(135deg,#F97316,#F43F5E);--r:16px;--rs:10px;--rp:50px}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--white);color:var(--dark);font-family:'Inter',sans-serif;overflow-x:hidden;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{text-decoration:none}
+button{cursor:pointer}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;transition:all .4s var(--ease)}
+.nav.scrolled{background:rgba(255,255,255,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 2px 24px rgba(0,0,0,.07);padding:10px 5%}
+.logo{font-family:'Playfair Display',serif;font-size:clamp(16px,2.2vw,20px);color:#fff;font-weight:700;display:flex;align-items:center;gap:8px;transition:color .3s}
+.nav.scrolled .logo{color:var(--ocean)}
+.logo-box{width:34px;height:34px;background:var(--grad1);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;flex-shrink:0}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.85);font-size:13px;font-weight:500;transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--coral);border-radius:2px;transition:width .3s}
+.nav-links a:hover::after,.nav-links a.act::after{width:100%}
+.nav.scrolled .nav-links a{color:var(--d3)}
+.nav.scrolled .nav-links a:hover{color:var(--ocean)}
+.nav-cta{background:var(--grad3);color:#fff;padding:10px 22px;border-radius:var(--rp);font-size:13px;font-weight:600;border:none;box-shadow:0 4px 14px rgba(249,115,22,.25);transition:all .3s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(249,115,22,.35)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:6px}
+.hamburger span{width:22px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+.nav.scrolled .hamburger span{background:var(--dark)}
+.mmenu{display:none;position:fixed;inset:0;z-index:890;background:var(--white);padding:90px 24px 40px;flex-direction:column;gap:20px;overflow-y:auto}
+.mmenu.open{display:flex}
+.mmenu a{font-family:'Playfair Display',serif;font-size:28px;color:var(--dark);padding:8px 0;border-bottom:1px solid var(--light2)}
+
+/* HERO */
+.hero{width:100%;min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:1}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-ov{position:absolute;inset:0;z-index:2;background:linear-gradient(135deg,rgba(15,23,42,.88),rgba(3,105,161,.55),rgba(139,92,246,.35))}
+.hero-inner{position:relative;z-index:5;width:100%;max-width:680px;padding:0 5%}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);border-radius:var(--rp);padding:8px 18px;font-size:clamp(11px,1.4vw,13px);font-weight:500;color:#fff;margin-bottom:20px;opacity:0;animation:su .7s .3s forwards}
+.hero-dot{width:8px;height:8px;background:var(--emerald);border-radius:50%;animation:pu 2s infinite}
+@keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(32px,6vw,72px);font-weight:700;line-height:1.08;color:#fff;margin-bottom:18px;opacity:0;animation:su .8s .5s forwards}
+.hero .acc{background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:clamp(13px,1.5vw,16px);line-height:1.8;color:rgba(255,255,255,.78);max-width:460px;margin-bottom:32px;opacity:0;animation:su .8s .7s forwards}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:su .8s .9s forwards}
+.btn-s{background:var(--grad3);color:#fff;padding:14px 28px;border-radius:var(--rp);font-size:14px;font-weight:600;border:none;transition:all .3s;box-shadow:0 4px 18px rgba(249,115,22,.28);display:inline-flex;align-items:center;gap:6px;min-height:48px}
+.btn-s:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(249,115,22,.4)}
+.btn-o{color:#fff;padding:14px 24px;border:1.5px solid rgba(255,255,255,.28);border-radius:var(--rp);font-size:14px;font-weight:500;transition:all .3s;display:inline-flex;align-items:center;gap:8px;min-height:48px}
+.btn-o:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.45)}
+.hbadge{position:absolute;bottom:60px;right:5%;z-index:6;background:rgba(255,255,255,.12);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:18px 24px;animation:fl 4s ease-in-out infinite,su .8s 1.1s forwards;opacity:0}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hbadge .bn{font-family:'Playfair Display',serif;font-size:32px;color:#fff;font-weight:700}
+.hbadge .bl{font-size:11px;color:rgba(255,255,255,.65);margin-top:2px}
+.scroll-h{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:6px;animation:bo 2.5s ease-in-out infinite}
+@keyframes bo{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+.scroll-l{width:1px;height:36px;background:linear-gradient(to bottom,rgba(255,255,255,.4),transparent)}
+.scroll-h span{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+@keyframes su{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--dark)}
+.st{padding:28px 12px;text-align:center;border-right:1px solid rgba(255,255,255,.06);transition:background .3s}
+.st:last-child{border-right:none}
+.st:hover{background:rgba(255,255,255,.03)}
+.st-i{font-size:22px;margin-bottom:6px}
+.st-v{font-family:'Playfair Display',serif;font-size:clamp(20px,2.5vw,26px);font-weight:700;background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.2}
+.st-v small{font-size:13px;font-family:'Inter',sans-serif}
+.st-l{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:3px}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* SECTION */
+.sec{padding:clamp(60px,8vw,100px) 5%}
+.sec-g{background:var(--light)}
+.sec-dk{background:linear-gradient(135deg,#0F172A 0%,#1E1B4B 50%,#0F172A 100%);color:#fff}
+.sl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.sl::before{content:'';width:18px;height:2px;border-radius:2px}
+.sl-b{color:var(--ocean)}.sl-b::before{background:var(--ocean)}
+.sl-c{color:var(--coral)}.sl-c::before{background:var(--coral)}
+.sl-e{color:var(--emerald)}.sl-e::before{background:var(--emerald)}
+.sl-p{color:var(--purple)}.sl-p::before{background:var(--purple)}
+.sl-w{color:rgba(255,255,255,.55)}.sl-w::before{background:rgba(255,255,255,.35)}
+.st2{font-family:'Playfair Display',serif;font-size:clamp(24px,3.5vw,44px);font-weight:700;line-height:1.15;margin-bottom:14px}
+.gr{background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sb{font-size:clamp(14px,1.5vw,15px);line-height:1.85;color:var(--d4);max-width:520px}
+.sec-dk .sb{color:rgba(255,255,255,.6)}
+
+/* GALLERY */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 180px;gap:6px;margin-top:40px;border-radius:var(--r);overflow:hidden}
+.gi{overflow:hidden;position:relative;cursor:pointer}
+.gi:first-child{grid-row:1/3}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.gi:hover img{transform:scale(1.05)}
+.gi-o{position:absolute;inset:0;background:linear-gradient(to top,rgba(15,23,42,.55),transparent 50%);display:flex;align-items:flex-end;padding:14px;opacity:0;transition:opacity .3s}
+.gi:hover .gi-o{opacity:1}
+.gi-o span{font-size:11px;font-weight:600;color:#fff;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:4px 12px;border-radius:var(--rp)}
+
+/* ROOMS */
+.rl{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px;align-items:start}
+.rp{position:sticky;top:96px}
+.rp-img{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);margin-bottom:12px}
+.rp-img img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.rp-bd{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rp-b{text-align:center;padding:14px;background:var(--light);border-radius:var(--rs)}
+.rp-bv{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.rp-bl{font-size:11px;color:var(--d4);margin-top:2px}
+.rcs{display:flex;flex-direction:column;gap:10px}
+.rc{background:var(--white);border:1px solid var(--light2);border-radius:14px;padding:18px 20px;transition:all .3s var(--ease);cursor:pointer;position:relative;overflow:hidden}
+.rc::before{content:'';position:absolute;left:0;top:0;width:4px;height:0;border-radius:0 4px 4px 0;transition:height .35s}
+.rc:nth-child(1)::before{background:var(--grad2)}
+.rc:nth-child(2)::before,.rc:nth-child(3)::before{background:var(--grad1)}
+.rc:nth-child(4)::before{background:linear-gradient(135deg,var(--emerald),var(--ocean-l))}
+.rc:nth-child(5)::before{background:var(--grad3)}
+.rc:hover{border-color:var(--ocean-ll);transform:translateX(4px);box-shadow:0 6px 24px rgba(14,165,233,.08)}
+.rc:hover::before{height:100%}
+.rch{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap}
+.rcn{font-family:'Playfair Display',serif;font-size:clamp(15px,1.6vw,17px);font-weight:600}
+.rtg{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:var(--rp);flex-shrink:0}
+.rtg-b{background:rgba(14,165,233,.1);color:var(--ocean)}
+.rtg-p{background:rgba(139,92,246,.1);color:var(--purple)}
+.rtg-e{background:rgba(16,185,129,.1);color:var(--emerald)}
+.rtg-o{background:rgba(249,115,22,.1);color:var(--coral)}
+.ram{display:flex;flex-wrap:wrap;gap:4px}
+.ra{font-size:11px;color:var(--d3);background:var(--light);padding:3px 10px;border-radius:var(--rp)}
+
+/* FACILITIES */
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.fc{background:var(--white);border:1px solid var(--light2);border-radius:var(--r);padding:24px 20px;transition:all .3s}
+.fc:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(0,0,0,.06);border-color:transparent}
+.fi{width:46px;height:46px;border-radius:var(--rs);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:12px}
+.fi1{background:rgba(14,165,233,.1)}.fi2{background:rgba(139,92,246,.1)}.fi3{background:rgba(249,115,22,.1)}
+.fi4{background:rgba(16,185,129,.1)}.fi5{background:rgba(244,63,94,.1)}.fi6{background:rgba(251,191,36,.1)}
+.fi7{background:rgba(14,165,233,.1)}.fi8{background:rgba(139,92,246,.1)}.fi9{background:rgba(249,115,22,.1)}
+.fn{font-family:'Playfair Display',serif;font-size:17px;font-weight:600;margin-bottom:4px}
+.fd{font-size:13px;color:var(--d4);line-height:1.6}
+
+/* LOCATION */
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.dg2{margin-bottom:20px}
+.dgt{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ocean);margin-bottom:8px;padding-bottom:6px;border-bottom:2px solid var(--light2)}
+.dr{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--light2);transition:padding-left .3s}
+.dr:hover{padding-left:6px}
+.dnn{font-size:14px}
+.dvv{font-size:12px;font-weight:600;color:var(--ocean);flex-shrink:0;margin-left:8px}
+.mw{border-radius:var(--r);overflow:hidden;border:1px solid var(--light2)}
+.mw iframe{width:100%;height:380px;border:0;display:block}
+.mf{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ma{font-size:13px;color:var(--d4)}
+.ml{font-size:12px;font-weight:600;color:var(--ocean);display:flex;align-items:center;gap:5px;transition:gap .3s}
+.ml:hover{gap:10px}
+
+/* TOURS */
+.tscroll{display:flex;gap:18px;margin-top:40px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.tscroll::-webkit-scrollbar{height:5px}
+.tscroll::-webkit-scrollbar-track{background:rgba(255,255,255,.06);border-radius:10px}
+.tscroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:10px}
+.tc{min-width:280px;max-width:310px;scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;overflow:hidden;transition:all .35s;flex-shrink:0}
+.tc:hover{transform:translateY(-6px);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);box-shadow:0 16px 48px rgba(0,0,0,.25)}
+.tc-img{height:200px;overflow:hidden;position:relative}
+.tc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.tc:hover .tc-img img{transform:scale(1.07)}
+.tc-dst{position:absolute;top:12px;right:12px;background:rgba(15,23,42,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);padding:3px 11px;border-radius:var(--rp);font-size:11px;font-weight:600;color:#fff}
+.tc-bd{padding:18px}
+.tc-nm{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#fff;margin-bottom:6px}
+.tc-ds{font-size:12px;color:rgba(255,255,255,.55);line-height:1.6;margin-bottom:12px}
+.tc-tg{display:flex;flex-wrap:wrap;gap:4px}
+.ttg{font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:var(--rp);background:rgba(255,255,255,.07);color:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.1)}
+
+/* TOUR BANNER */
+.tb{background:linear-gradient(135deg,rgba(14,165,233,.12),rgba(139,92,246,.12),rgba(249,115,22,.12));border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:clamp(24px,4vw,40px);margin-top:48px;position:relative;overflow:hidden}
+.tb::before{content:'';position:absolute;top:-80px;right:-80px;width:250px;height:250px;background:radial-gradient(circle,rgba(249,115,22,.18),transparent 70%);pointer-events:none}
+.tb::after{content:'';position:absolute;bottom:-80px;left:-80px;width:250px;height:250px;background:radial-gradient(circle,rgba(139,92,246,.18),transparent 70%);pointer-events:none}
+.tbg{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;position:relative;z-index:1}
+.tbb{display:inline-flex;align-items:center;gap:6px;background:var(--grad3);color:#fff;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:var(--rp);margin-bottom:14px}
+.tbh{font-family:'Playfair Display',serif;font-size:clamp(20px,2.5vw,32px);font-weight:700;color:#fff;margin-bottom:8px;line-height:1.18}
+.tbd{font-size:13px;color:rgba(255,255,255,.6);line-height:1.7;max-width:480px;margin-bottom:18px}
+.tbck{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.tbci{font-size:11px;color:rgba(255,255,255,.75);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:4px 13px;border-radius:var(--rp);display:flex;align-items:center;gap:5px}
+.tbci::before{content:'✓';color:var(--emerald);font-weight:700;font-size:11px}
+.tbac{display:flex;gap:10px;flex-wrap:wrap}
+.tbpx{text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:24px 32px;flex-shrink:0}
+.tbfr{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:4px}
+.tbam{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,50px);color:#fff;font-weight:700;line-height:1}
+.tbam .cu{font-size:20px;font-weight:400}
+.tbpp{font-size:11px;color:rgba(255,255,255,.45);margin-top:2px}
+.tbog{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.tboc{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:1px}
+.tbov{font-family:'Playfair Display',serif;font-size:18px;color:rgba(255,255,255,.75)}
+.tbnt{font-size:11px;color:rgba(255,255,255,.35);margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.06)}
+
+/* POLICIES */
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.pc{padding:20px;border:1px solid var(--light2);border-radius:14px;background:var(--white);transition:all .3s}
+.pc:hover{border-color:var(--ocean-ll);box-shadow:0 6px 24px rgba(14,165,233,.07)}
+.pic{font-size:20px;margin-bottom:8px}
+.pnm{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ocean);margin-bottom:3px}
+.pvl{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;margin-bottom:2px}
+.pnt{font-size:12px;color:var(--d4)}
+
+/* CONTACT */
+.csc{padding:clamp(60px,8vw,100px) 5%;position:relative;overflow:hidden;background:var(--light)}
+.csc::before{content:'';position:absolute;top:-150px;right:-150px;width:400px;height:400px;background:radial-gradient(circle,rgba(14,165,233,.06),transparent 70%);pointer-events:none}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.cms{display:flex;flex-direction:column;gap:10px;margin:20px 0}
+.cc{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--white);border:1px solid var(--light2);border-radius:14px;color:inherit;transition:all .3s;min-height:48px}
+.cc:hover{border-color:var(--ocean-ll);transform:translateX(4px);box-shadow:0 6px 24px rgba(14,165,233,.07)}
+.cci{width:42px;height:42px;border-radius:var(--rs);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.cci1{background:rgba(16,185,129,.1)}.cci2{background:rgba(14,165,233,.1)}.cci3{background:rgba(249,115,22,.1)}
+.ccl{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--d4);margin-bottom:1px}
+.ccv{font-family:'Playfair Display',serif;font-size:15px;font-weight:600}
+.cca{margin-left:auto;color:var(--ocean);font-size:15px;transition:transform .3s}
+.cc:hover .cca{transform:translateX(4px)}
+.pls{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.pl{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ocean);background:rgba(14,165,233,.05);border:1px solid rgba(14,165,233,.12);padding:8px 16px;border-radius:var(--rp);transition:all .3s}
+.pl:hover{background:rgba(14,165,233,.1)}
+.fbx{background:var(--white);border:1px solid var(--light2);border-radius:18px;padding:clamp(24px,3vw,32px);box-shadow:0 6px 32px rgba(0,0,0,.04)}
+.ftt{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;margin-bottom:18px}
+.fgr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.fgg{display:flex;flex-direction:column;gap:4px}
+.fgg.fu{grid-column:1/-1}
+.fgg label{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--d4)}
+.fgg input,.fgg textarea,.fgg select{background:var(--light);border:1px solid var(--light2);color:var(--dark);padding:12px 14px;border-radius:var(--rs);font-family:'Inter',sans-serif;font-size:14px;outline:none;transition:all .3s;width:100%;min-height:44px}
+.fgg input:focus,.fgg textarea:focus,.fgg select:focus{border-color:var(--ocean);box-shadow:0 0 0 3px rgba(14,165,233,.12)}
+.fgg textarea{height:76px;resize:none}
+.fsb{width:100%;background:var(--grad3);color:#fff;border:none;padding:14px;border-radius:var(--rp);font-family:'Inter',sans-serif;font-size:14px;font-weight:600;margin-top:6px;transition:all .3s;box-shadow:0 4px 18px rgba(249,115,22,.22);min-height:48px}
+.fsb:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(249,115,22,.35)}
+.fno{font-size:12px;color:var(--d4);text-align:center;margin-top:6px}
+
+/* FOOTER */
+.ft{background:var(--dark);color:#fff;padding:44px 5% 24px}
+.ftg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px}
+.ftl{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-bottom:8px;background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ftd{font-size:13px;color:rgba(255,255,255,.45);line-height:1.7;max-width:250px}
+.fth{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:12px}
+.ftli{list-style:none;display:flex;flex-direction:column;gap:9px}
+.ftli a{color:rgba(255,255,255,.6);font-size:13px;transition:color .3s}
+.ftli a:hover{color:var(--ocean-l)}
+.ftb{border-top:1px solid rgba(255,255,255,.06);padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.ftc{font-size:11px;color:rgba(255,255,255,.3)}
+.fts{display:flex;gap:7px}
+.fts a{width:32px;height:32px;border:1px solid rgba(255,255,255,.1);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.45);font-size:13px;transition:all .3s}
+.fts a:hover{border-color:var(--ocean-l);color:var(--ocean-l);transform:translateY(-2px)}
+
+/* WHATSAPP */
+.wab{position:fixed;bottom:24px;right:24px;z-index:999;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 24px rgba(37,211,102,.4);animation:wp 3s ease-in-out infinite;transition:transform .3s}
+.wab:hover{transform:scale(1.1)}
+@keyframes wp{0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.4)}50%{box-shadow:0 6px 40px rgba(37,211,102,.65)}}
+
+/* LIGHTBOX */
+.lb{display:none;position:fixed;inset:0;z-index:9990;background:rgba(0,0,0,.94);align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:90vh;object-fit:contain;border-radius:6px}
+.lbx{position:absolute;top:16px;right:20px;color:#fff;font-size:24px;background:rgba(255,255,255,.1);border:none;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .3s}
+.lbx:hover{background:rgba(255,255,255,.2)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+.nav-links,.nav-cta{display:none}
+.hamburger{display:flex}
+.hbadge{bottom:80px}
+.stats{grid-template-columns:repeat(3,1fr)}
+.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}
+.gal .gi:first-child{grid-row:auto;grid-column:1/-1}
+.rl,.lg,.cg{grid-template-columns:1fr}
+.rp{position:static}
+.fg{grid-template-columns:1fr 1fr}
+.pg{grid-template-columns:1fr 1fr}
+.ftg{grid-template-columns:1fr 1fr}
+.tbg{grid-template-columns:1fr}
+.tbpx{max-width:280px}
+}
+@media(max-width:600px){
+.stats{grid-template-columns:1fr 1fr}
+.st:nth-child(5){grid-column:1/-1}
+.gal{grid-template-columns:1fr;grid-template-rows:auto}
+.gal .gi:first-child{grid-column:auto}
+.fg,.pg{grid-template-columns:1fr}
+.fgr{grid-template-columns:1fr}
+.ftg{grid-template-columns:1fr}
+.hbadge{display:none}
+.tc{min-width:260px}
+}
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/94768019873?text=Hello%2C%20I%20am%20interested%20in%20booking%20Lanka%20Twin%20Residences." class="wab" target="_blank" aria-label="WhatsApp">💬</a>
+
+<div class="mmenu" id="mm">
+<a href="#apartment" onclick="cm()">Apartment</a>
+<a href="#facilities" onclick="cm()">Facilities</a>
+<a href="#location" onclick="cm()">Location</a>
+<a href="#tours" onclick="cm()">Explore Sri Lanka</a>
+<a href="#contact" onclick="cm()">Contact</a>
+</div>
+
+<nav class="nav" id="nv">
+<a href="#" class="logo"><div class="logo-box">LT</div>Lanka Twin Residences</a>
+<ul class="nav-links">
+<li><a href="#apartment">Apartment</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#location">Location</a></li>
+<li><a href="#tours">Explore</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<a href="https://wa.me/94768019873" class="nav-cta" target="_blank">Book Now ✨</a>
+<button class="hamburger" onclick="tm()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="hero" id="hero">
+<div class="hero-bg"><img src="livingroom.png" alt="Lanka Twin Residences Living Room" loading="eager"></div>
+<div class="hero-ov"></div>
+<div class="hero-inner">
+<div class="hero-tag"><span class="hero-dot"></span> Pragathi Mawatha · Wattala · Sri Lanka</div>
+<h1>Your Perfect<br><span class="acc">Home</span> in<br>Sri Lanka</h1>
+<p class="hero-sub">A fully private 3-bedroom luxury apartment — 30 minutes from Bandaranaike Airport, 20 minutes from Colombo City. 100% exclusively yours.</p>
+<div class="hero-btns"><a href="#contact" class="btn-s">Enquire Now ✉️</a><a href="#apartment" class="btn-o">↓ Explore the Space</a></div>
+</div>
+<div class="hbadge"><div class="bn">5.0 ⭐</div><div class="bl">Google Rating · 6 Reviews</div></div>
+<div class="scroll-h"><div class="scroll-l"></div><span>Scroll</span></div>
+</section>
+
+<div class="stats">
+<div class="st rv"><div class="st-i">✈️</div><div class="st-v">30<small>min</small></div><div class="st-l">To Airport</div></div>
+<div class="st rv d1"><div class="st-i">🏙️</div><div class="st-v">20<small>min</small></div><div class="st-l">To Colombo</div></div>
+<div class="st rv d2"><div class="st-i">🛏️</div><div class="st-v">3</div><div class="st-l">King Bedrooms</div></div>
+<div class="st rv d3"><div class="st-i">👥</div><div class="st-v">6</div><div class="st-l">Max Guests</div></div>
+<div class="st rv d4"><div class="st-i">🔒</div><div class="st-v">24/7</div><div class="st-l">Caretaker</div></div>
+</div>
+
+<section class="sec" id="apartment">
+<div class="sl sl-b rv">The Apartment</div>
+<h2 class="st2 rv d1">A Space Designed for<br><span class="gr">Comfort & Elegance</span></h2>
+<p class="sb rv d2">Three king-size bedrooms, a modern kitchen, spacious living and dining areas — everything you need for a luxurious Sri Lankan stay.</p>
+<div class="gal rv d3">
+<div class="gi" onclick="ol('livingroom.png')"><img src="livingroom.png" alt="Living Room" loading="lazy"><div class="gi-o"><span>Living & Dining</span></div></div>
+<div class="gi" onclick="ol('bedroom.jpg')"><img src="bedroom.jpg" alt="Master Bedroom" loading="lazy"><div class="gi-o"><span>Master Bedroom</span></div></div>
+<div class="gi" onclick="ol('bathroom.jpg')"><img src="bathroom.jpg" alt="Bathroom" loading="lazy"><div class="gi-o"><span>En-Suite Bathroom</span></div></div>
+<div class="gi" onclick="ol('kitchen.jpg')"><img src="kitchen.jpg" alt="Kitchen" loading="lazy"><div class="gi-o"><span>Modern Kitchen</span></div></div>
+<div class="gi" onclick="ol('room2.png')"><img src="room2.png" alt="Bedroom 2" loading="lazy"><div class="gi-o"><span>Bedroom 2</span></div></div>
+</div>
+<div class="rl">
+<div class="rp rv"><div class="rp-img"><img id="rpv" src="bedroom.jpg" alt="Room Preview"></div><div class="rp-bd"><div class="rp-b"><div class="rp-bv">100%</div><div class="rp-bl">Private</div></div><div class="rp-b"><div class="rp-bv">24/7</div><div class="rp-bl">Caretaker</div></div></div></div>
+<div class="rcs">
+<div class="rc rv" onmouseenter="sp('bedroom.jpg')" ontouchstart="sp('bedroom.jpg')"><div class="rch"><div class="rcn">🛏️ Bedroom 1 — Master</div><div class="rtg rtg-b">En-Suite</div></div><div class="ram"><span class="ra">King Mattress</span><span class="ra">2 Pillows</span><span class="ra">Duvet</span><span class="ra">Wardrobe</span><span class="ra">Dressing Table</span><span class="ra">AC</span><span class="ra">Fan</span><span class="ra">Hot Water</span><span class="ra">En-Suite Bath</span></div></div>
+<div class="rc rv d1" onmouseenter="sp('room2.png')" ontouchstart="sp('room2.png')"><div class="rch"><div class="rcn">🛏️ Bedroom 2</div><div class="rtg rtg-p">King</div></div><div class="ram"><span class="ra">King Mattress</span><span class="ra">2 Pillows</span><span class="ra">Duvet</span><span class="ra">Wardrobe</span><span class="ra">Dressing Table</span><span class="ra">Mirror</span><span class="ra">AC</span><span class="ra">Fan</span></div></div>
+<div class="rc rv d2" onmouseenter="sp('room2.png')" ontouchstart="sp('room2.png')"><div class="rch"><div class="rcn">🛏️ Bedroom 3</div><div class="rtg rtg-p">King</div></div><div class="ram"><span class="ra">King Mattress</span><span class="ra">2 Pillows</span><span class="ra">Duvet</span><span class="ra">Wardrobe</span><span class="ra">Mirror</span><span class="ra">AC</span><span class="ra">Fan</span></div></div>
+<div class="rc rv d3" onmouseenter="sp('bathroom.jpg')" ontouchstart="sp('bathroom.jpg')"><div class="rch"><div class="rcn">🚿 Shared Bathroom</div><div class="rtg rtg-e">Hot Water</div></div><div class="ram"><span class="ra">Hot Water Shower</span><span class="ra">Mirror</span><span class="ra">Washing Machine</span><span class="ra">2 Basins</span></div></div>
+<div class="rc rv d4" onmouseenter="sp('kitchen.jpg')" ontouchstart="sp('kitchen.jpg')"><div class="rch"><div class="rcn">🛋️ Living & Kitchen</div><div class="rtg rtg-o">Full</div></div><div class="ram"><span class="ra">Dining 6 Seats</span><span class="ra">Sofa Set</span><span class="ra">Microwave</span><span class="ra">Fridge</span><span class="ra">Full Cutlery</span><span class="ra">Iron</span><span class="ra">Air Cooler</span></div></div>
+</div></div>
+</section>
+
+<section class="sec sec-g" id="facilities">
+<div class="sl sl-e rv">Amenities</div>
+<h2 class="st2 rv d1">Everything You <span class="gr">Need</span></h2>
+<div class="fg">
+<div class="fc rv"><div class="fi fi1">❄️</div><div class="fn">Air Conditioning</div><div class="fd">Individual AC in all 3 bedrooms and living areas.</div></div>
+<div class="fc rv d1"><div class="fi fi2">📶</div><div class="fn">High-Speed WiFi</div><div class="fd">Reliable fast WiFi. Perfect for remote work & streaming.</div></div>
+<div class="fc rv d2"><div class="fi fi3">🚗</div><div class="fn">Secure Parking</div><div class="fd">Free parking for 3 vehicles. Remote gate, 24hr CCTV.</div></div>
+<div class="fc rv d3"><div class="fi fi4">🧺</div><div class="fn">Washing Machine</div><div class="fd">Full-size machine and outdoor drying rack.</div></div>
+<div class="fc rv d4"><div class="fi fi5">🍳</div><div class="fn">Full Kitchen</div><div class="fd">Microwave, fridge, pans, 12 plates, full cutlery.</div></div>
+<div class="fc rv"><div class="fi fi6">🔒</div><div class="fn">24H Security</div><div class="fd">CCTV covering parking and grounds.</div></div>
+<div class="fc rv d1"><div class="fi fi7">👤</div><div class="fn">Caretaker Welcome</div><div class="fd">Personal welcome, apartment tour, key handover.</div></div>
+<div class="fc rv d2"><div class="fi fi8">🏠</div><div class="fn">100% Private</div><div class="fd">Entire apartment exclusively yours.</div></div>
+<div class="fc rv d3"><div class="fi fi9">🚿</div><div class="fn">Hot Water</div><div class="fd">Both bathrooms. Towels, soap & shampoo provided.</div></div>
+</div></section>
+
+<section class="sec" id="location">
+<div class="sl sl-p rv">Location</div>
+<h2 class="st2 rv d1"><span class="gr">Everything</span> Within Easy Reach</h2>
+<div class="lg">
+<div>
+<div class="dg2 rv"><div class="dgt">🚶 Walking Distance</div>
+<div class="dr"><span class="dnn">Power Asian Gym</span><span class="dvv">50m</span></div>
+<div class="dr"><span class="dnn">Keells Supermarket</span><span class="dvv">150m</span></div>
+<div class="dr"><span class="dnn">Pharmacy</span><span class="dvv">150m</span></div>
+<div class="dr"><span class="dnn">Sampath Bank & ATM</span><span class="dvv">150m</span></div>
+<div class="dr"><span class="dnn">Bus Stop</span><span class="dvv">100m</span></div>
+<div class="dr"><span class="dnn">Glomark Supermarket</span><span class="dvv">350m</span></div>
+<div class="dr"><span class="dnn">Wattala City Centre</span><span class="dvv">400m</span></div></div>
+<div class="dg2 rv d2"><div class="dgt">🚗 By Car</div>
+<div class="dr"><span class="dnn">Hemas Hospital</span><span class="dvv">3 min</span></div>
+<div class="dr"><span class="dnn">Uswetakeiyawa Beach</span><span class="dvv">15 min</span></div>
+<div class="dr"><span class="dnn">Colombo City</span><span class="dvv">20 min</span></div>
+<div class="dr"><span class="dnn">BIA Airport</span><span class="dvv">30 min</span></div>
+<div class="dr"><span class="dnn">Negombo Beach</span><span class="dvv">25 min</span></div></div>
+</div>
+<div class="mw rv d2"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.2!2d79.89!3d7.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMDAnMDAuMCJOIDc5wrA1Myc0NC40IkU!5e0!3m2!1sen!2slk!4v1" allowfullscreen loading="lazy" title="Map"></iframe><div class="mf"><span class="ma">Pragathi Mawatha, Wattala 11300</span><a href="https://maps.google.com/?q=Lanka+Twin+Residences+Wattala" target="_blank" class="ml">Open Maps →</a></div></div>
+</div></section>
+
+<section class="sec sec-dk" id="tours">
+<div class="sl sl-w rv">Explore Sri Lanka</div>
+<h2 class="st2 rv d1" style="color:#fff">Your <span class="gr">Gateway</span> to the Island</h2>
+<p class="sb rv d2">Lanka Twin Residences is the perfect base for exploring Sri Lanka. Our caretaker can arrange transport and tours.</p>
+<div class="tscroll rv d3">
+<div class="tc"><div class="tc-img"><img src="sigiriya.png" alt="Sigiriya" loading="lazy"><div class="tc-dst">3 hrs</div></div><div class="tc-bd"><div class="tc-nm">Sigiriya Rock Fortress</div><div class="tc-ds">UNESCO World Heritage. Ancient rock fortress rising 180m above jungle.</div><div class="tc-tg"><span class="ttg">UNESCO</span><span class="ttg">History</span><span class="ttg">Adventure</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="kandy.png" alt="Kandy Temple" loading="lazy"><div class="tc-dst">2.5 hrs</div></div><div class="tc-bd"><div class="tc-nm">Kandy — Cultural Capital</div><div class="tc-ds">Temple of the Tooth Relic, Kandy Lake and Botanical Gardens.</div><div class="tc-tg"><span class="ttg">UNESCO</span><span class="ttg">Culture</span><span class="ttg">Temple</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="ella.png" alt="Ella Train" loading="lazy"><div class="tc-dst">4 hrs</div></div><div class="tc-bd"><div class="tc-nm">Scenic Train to Ella</div><div class="tc-ds">World's most beautiful train journey through tea plantations.</div><div class="tc-tg"><span class="ttg">Scenic</span><span class="ttg">Tea Country</span><span class="ttg">Ella</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="safari.png" alt="Udawalawe Safari" loading="lazy"><div class="tc-dst">4 hrs</div></div><div class="tc-bd"><div class="tc-nm">Udawalawe Safari</div><div class="tc-ds">Elephants, leopards and exotic birds on a thrilling jeep safari.</div><div class="tc-tg"><span class="ttg">Wildlife</span><span class="ttg">Safari</span><span class="ttg">Elephants</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="beach.png" alt="Beaches" loading="lazy"><div class="tc-dst">3 hrs</div></div><div class="tc-bd"><div class="tc-nm">Southern Beaches</div><div class="tc-ds">Golden sand, turquoise waters — Sri Lanka's stunning coastline.</div><div class="tc-tg"><span class="ttg">Beach</span><span class="ttg">Swimming</span><span class="ttg">Surfing</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="galle.png" alt="Galle Fort" loading="lazy"><div class="tc-dst">2.5 hrs</div></div><div class="tc-bd"><div class="tc-nm">Galle Fort</div><div class="tc-ds">UNESCO Dutch colonial fort with stunning sunset views.</div><div class="tc-tg"><span class="ttg">UNESCO</span><span class="ttg">Colonial</span><span class="ttg">Sunset</span></div></div></div>
+<div class="tc"><div class="tc-img"><img src="whale.png" alt="Whale Watching" loading="lazy"><div class="tc-dst">3 hrs</div></div><div class="tc-bd"><div class="tc-nm">Whale Watching — Mirissa</div><div class="tc-ds">See blue whales up close at one of the world's best spots.</div><div class="tc-tg"><span class="ttg">Ocean</span><span class="ttg">Whales</span><span class="ttg">Snorkeling</span></div></div></div>
+</div>
+<div class="tb rv d4"><div class="tbg"><div>
+<div class="tbb">🌟 Signature Tour Package</div>
+<h3 class="tbh">Discover Sri Lanka —<br>The Complete Journey</h3>
+<p class="tbd">Lanka Twin Travels offers fully private, customised tour packages. Airport to airport — everything included.</p>
+<div class="tbck"><span class="tbci">Airport Pickup</span><span class="tbci">Private Vehicle & Guide</span><span class="tbci">All Meals</span><span class="tbci">Luxury Hotels</span><span class="tbci">All Entrance Fees</span><span class="tbci">Fully Customisable</span></div>
+<div class="tbac"><a href="https://wa.me/447460865375?text=Hello%2C%20interested%20in%20a%20Sri%20Lanka%20tour." class="btn-s" target="_blank">📱 UK WhatsApp</a><a href="https://wa.me/94768019873?text=Hello%2C%20interested%20in%20a%20tour." class="btn-o" target="_blank">→ Sri Lanka</a></div>
+</div>
+<div class="tbpx"><div class="tbfr">Starting From</div><div class="tbam"><span class="cu">$</span>299</div><div class="tbpp">USD per person</div><div class="tbog"><div><div class="tboc">🇬🇧 GBP</div><div class="tbov">£237</div></div><div><div class="tboc">🇪🇺 EUR</div><div class="tbov">€278</div></div><div><div class="tboc">🇦🇺 AUD</div><div class="tbov">A$465</div></div><div><div class="tboc">🇨🇦 CAD</div><div class="tbov">C$410</div></div></div><div class="tbnt">5 Nights 6 Days · All Inclusive</div></div>
+</div></div>
+</section>
+
+<div class="sec">
+<div class="sl sl-c rv">House Rules</div>
+<div class="pg">
+<div class="pc rv"><div class="pic">🕐</div><div class="pnm">Check-in</div><div class="pvl">From 2 PM</div><div class="pnt">Caretaker welcomes you</div></div>
+<div class="pc rv d1"><div class="pic">🕙</div><div class="pnm">Check-out</div><div class="pvl">By 10 AM</div><div class="pnt">Early/late by arrangement</div></div>
+<div class="pc rv d2"><div class="pic">👥</div><div class="pnm">Max Guests</div><div class="pvl">6 Persons</div><div class="pnt">3 king bedrooms</div></div>
+<div class="pc rv d3"><div class="pic">🚭</div><div class="pnm">Smoking</div><div class="pvl">Balcony Only</div><div class="pnt">No indoor smoking</div></div>
+<div class="pc rv d4"><div class="pic">⚡</div><div class="pnm">Electricity</div><div class="pvl">15 kWh/day</div><div class="pnt">Excess LKR 100/unit</div></div>
+<div class="pc rv"><div class="pic">🔇</div><div class="pnm">Quiet Hours</div><div class="pvl">10PM — 7AM</div><div class="pnt">Residential area</div></div>
+<div class="pc rv d1"><div class="pic">🐾</div><div class="pnm">Pets</div><div class="pvl">On Request</div><div class="pnt">Prior approval needed</div></div>
+<div class="pc rv d2"><div class="pic">🎉</div><div class="pnm">Parties</div><div class="pvl">Not Allowed</div><div class="pnt">Small gatherings OK</div></div>
+</div></div>
+
+<section class="csc" id="contact">
+<div class="cg">
+<div>
+<div class="sl sl-b rv">Get In Touch</div>
+<h2 class="st2 rv d1">Ready to Call<br>Wattala <span class="gr">Home?</span></h2>
+<p class="sb rv d2">Our caretaker is available 24/7. We respond via WhatsApp within minutes.</p>
+<div class="cms rv d3">
+<a href="https://wa.me/94768019873?text=Hello%2C%20interested%20in%20Lanka%20Twin%20Residences." class="cc" target="_blank"><div class="cci cci1">💬</div><div><div class="ccl">WhatsApp — Sri Lanka</div><div class="ccv">+94 76 801 9873</div></div><div class="cca">→</div></a>
+<a href="https://wa.me/447460865375?text=Hello%2C%20interested%20in%20Lanka%20Twin%20Residences." class="cc" target="_blank"><div class="cci cci2">🇬🇧</div><div><div class="ccl">WhatsApp — UK</div><div class="ccv">+44 7460 865375</div></div><div class="cca">→</div></a>
+<a href="https://www.airbnb.com/rooms/1679572106060772746" class="cc" target="_blank"><div class="cci cci3">🏠</div><div><div class="ccl">Book Instantly</div><div class="ccv">Airbnb</div></div><div class="cca">→</div></a>
+</div>
+<div class="rv d4"><div style="font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--d4);margin-bottom:6px">Also available on</div><div class="pls"><a href="https://www.booking.com" target="_blank" class="pl">Booking.com</a><a href="https://www.agoda.com" target="_blank" class="pl">Agoda</a><a href="https://www.airbnb.com/rooms/1679572106060772746" target="_blank" class="pl">Airbnb</a></div></div>
+</div>
+<div class="fbx rv d2">
+<div class="ftt">Send an Enquiry</div>
+<form id="ef" novalidate>
+<div class="fgr">
+<div class="fgg"><label>Your Name *</label><input id="fn" type="text" placeholder="Full name" required></div>
+<div class="fgg"><label>Phone / WhatsApp</label><input id="fp" type="tel" placeholder="+44 or +94..."></div>
+<div class="fgg"><label>Email *</label><input id="fe" type="email" placeholder="your@email.com" required></div>
+<div class="fgg"><label>Guests</label><select id="fg"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<div class="fgg"><label>Check-in</label><input id="fi" type="date"></div>
+<div class="fgg"><label>Check-out</label><input id="fo" type="date"></div>
+<div class="fgg fu"><label>Message</label><textarea id="fm" placeholder="Special requests?"></textarea></div>
+</div>
+<button type="submit" class="fsb">📱 Send via WhatsApp</button>
+<div class="fno">We respond within minutes · 24 hours</div>
+</form></div>
+</div></section>
+
+<footer class="ft">
+<div class="ftg">
+<div><div class="ftl">Lanka Twin Residences</div><p class="ftd">A fully private luxury 3-bedroom apartment in Wattala, Sri Lanka.</p><p style="margin-top:10px;font-size:12px;color:rgba(255,255,255,.35)">Pragathi Mawatha, Wattala 11300</p></div>
+<div><div class="fth">Apartment</div><ul class="ftli"><li><a href="#apartment">Rooms</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#contact">Rules</a></li></ul></div>
+<div><div class="fth">Explore</div><ul class="ftli"><li><a href="#location">Location</a></li><li><a href="#tours">Tours</a></li></ul></div>
+<div><div class="fth">Book Now</div><ul class="ftli"><li><a href="https://wa.me/94768019873" target="_blank">WhatsApp SL</a></li><li><a href="https://wa.me/447460865375" target="_blank">WhatsApp UK</a></li><li><a href="https://www.airbnb.com/rooms/1679572106060772746" target="_blank">Airbnb</a></li></ul></div>
+</div>
+<div class="ftb"><div class="ftc">© 2026 Lanka Twin Residences. All rights reserved.</div><div class="fts"><a href="https://wa.me/94768019873" target="_blank">💬</a><a href="#">📘</a><a href="#">📸</a></div></div>
+</footer>
+
+<div class="lb" id="lb"><button class="lbx" onclick="cl()">✕</button><img id="lbi" src="" alt=""></div>
+
+<script>
+var nv=document.getElementById('nv');
+window.addEventListener('scroll',function(){nv.classList.toggle('scrolled',scrollY>50)},{passive:true});
+var ob=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('vis')})},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.rv').forEach(function(el){ob.observe(el)});
+function ol(s){document.getElementById('lbi').src=s;document.getElementById('lb').classList.add('open');document.body.style.overflow='hidden'}
+function cl(){document.getElementById('lb').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)cl()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+function sp(s){var i=document.getElementById('rpv');if(i){i.style.opacity='0';setTimeout(function(){i.src=s;i.style.opacity='1'},180)}}
+function tm(){document.getElementById('mm').classList.toggle('open')}
+function cm(){document.getElementById('mm').classList.remove('open')}
+document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('fn').value||'Guest',p=document.getElementById('fp').value||'N/A',g=document.getElementById('fg').value,i=document.getElementById('fi').value||'TBD',o=document.getElementById('fo').value||'TBD',m=document.getElementById('fm').value||'None';window.open('https://wa.me/94768019873?text='+encodeURIComponent('Hello Lanka Twin Residences!\n\nName: '+n+'\nPhone: '+p+'\nGuests: '+g+'\nCheck-in: '+i+'\nCheck-out: '+o+'\nMessage: '+m),'_blank')});
+var secs=document.querySelectorAll('section[id]'),nls=document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll',function(){var c='';secs.forEach(function(s){if(scrollY>=s.offsetTop-200)c=s.id});nls.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+c)})},{passive:true});
+window.addEventListener('scroll',function(){var b=document.querySelector('.hero-bg img');if(b&&scrollY<innerHeight)b.style.transform='scale(1.06) translateY('+scrollY*.12+'px)';},{passive:true});
+</script>
+</body>
+</html>
